@@ -1,5 +1,5 @@
 # ==============================
-# Student Information Program
+# Student Information Programm
 # ==============================
 
 # Input student details
